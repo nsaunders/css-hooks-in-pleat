@@ -1,0 +1,24 @@
+{
+  "name": "pleat-counter",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@css-hooks/core": "^4.0.0",
+    "@effect/ui": "https://pkg.pr.new/Effect-TS/ui/@effect/ui@6679263b0b1ee6560c71656d39a2ae559b06a27c",
+    "@pleat/core": "file:vendor/core",
+    "@pleat/ui": "file:vendor/ui",
+    "effect": "4.1.7"
+  },
+  "devDependencies": {
+    "typescript": "~6.0.2",
+    "vite": "^8.3.6",
+    "vitest": "^5.1.1"
+  }
+}
